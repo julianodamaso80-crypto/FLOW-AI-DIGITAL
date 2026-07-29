@@ -32,3 +32,10 @@ coverage/
 
 # PDF reports (generated at runtime)
 api/reports/
+
+_backups/
+_to_delete/
+_incoming-site-v8.zip
+site-v8/node_modules/
+site-v8/out/
+site-v8/.next/

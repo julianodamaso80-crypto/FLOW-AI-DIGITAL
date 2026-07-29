@@ -1,0 +1,57 @@
+# ============================================================
+# FlowAI Digital — site-v8 (Next.js export estático) + API PDF
+# Para ativar em produção: renomeie este arquivo para "Dockerfile"
+# (guarde o atual como Dockerfile.v7) e faça push na main.
+# ============================================================
+
+# ---- Estágio 1: build do site Next.js ----
+FROM node:20-alpine AS builder
+WORKDIR /build
+COPY site-v8/package.json site-v8/package-lock.json ./
+RUN npm ci --no-audit --no-fund
+COPY site-v8/ ./
+RUN npm run build
+# resultado: /build/out (site estático)
+
+# ---- Estágio 2: nginx + API existente ----
+FROM node:20-alpine
+
+# nginx + chromium para geração de PDF (API existente)
+RUN apk add --no-cache \
+    nginx \
+    chromium \
+    nss \
+    freetype \
+    harfbuzz \
+    ca-certificates \
+    ttf-freefont \
+    font-noto \
+    font-noto-extra
+
+ENV PUPPETEER_EXECUTABLE_PATH=/usr/bin/chromium-browser
+ENV PUPPETEER_SKIP_CHROMIUM_DOWNLOAD=true
+
+RUN rm -rf /etc/nginx/http.d/* && rm -rf /usr/share/nginx/html/*
+
+# Site estático gerado pelo Next.js
+COPY --from=builder /build/out/ /usr/share/nginx/html/
+
+# Configuração do nginx do site-v8
+COPY site-v8/nginx.conf /etc/nginx/http.d/flowai.conf
+
+# API existente (gerador de diagnóstico PDF) — preservada
+COPY api/package.json api/package-lock.json* /app/api/
+WORKDIR /app/api
+RUN npm install --production 2>/dev/null || npm install --production --legacy-peer-deps
+COPY api/ /app/api/
+RUN mkdir -p /app/api/reports
+
+COPY start.sh /start.sh
+RUN chmod +x /start.sh
+
+EXPOSE 80
+
+HEALTHCHECK --interval=30s --timeout=10s --retries=3 \
+  CMD wget -qO- http://127.0.0.1/health || exit 1
+
+CMD ["/start.sh"]
