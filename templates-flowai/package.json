@@ -1,0 +1,20 @@
+{
+  "name": "flowai-posts",
+  "version": "2.0.0",
+  "description": "Sistema editorial FlowAI - gera carrosseis a partir do Cacador_noticias_ia",
+  "main": "gerar-posts.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "gerar": "node gerar-posts.js dados.json",
+    "exemplo": "node gerar-posts.js dados-exemplo.json"
+  },
+  "dependencies": {
+    "axios": "^1.15.2",
+    "dotenv": "^17.4.2",
+    "form-data": "^4.0.5",
+    "imgbb-uploader": "^1.5.1",
+    "puppeteer": "^21.0.0"
+  }
+}

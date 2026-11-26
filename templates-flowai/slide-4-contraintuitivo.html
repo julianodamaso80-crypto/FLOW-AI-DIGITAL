@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif:wght@700&family=Noto+Sans:wght@400;500;600;700&display=swap');
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  width: 1080px; height: 1350px;
+  background: #F5EFE6;
+  font-family: 'Noto Sans', sans-serif; color: #6B412D;
+  padding: 80px;
+  display: flex; flex-direction: column; justify-content: space-between;
+}
+.top { display: flex; justify-content: space-between; align-items: center; }
+.label { font-size: 22px; letter-spacing: 3px; text-transform: uppercase; color: #A95532; font-weight: 600; }
+.page { font-size: 18px; color: #8C847A; letter-spacing: 1px; font-weight: 500; }
+.middle { display: flex; flex-direction: column; justify-content: flex-start; flex: 1; margin: 60px 0 40px 0; padding-top: 80px; }
+.eyebrow { font-family: 'Noto Serif', serif; font-weight: 700; font-size: 32px; color: #A95532; font-style: italic; margin-bottom: 30px; }
+.headline-contra { font-family: 'Noto Serif', serif; font-weight: 700; font-size: 50px; line-height: 1.2; color: #6B412D; letter-spacing: -1px; margin-bottom: 40px; max-width: 920px; }
+.headline-contra .em { color: #C9653C; font-style: italic; }
+.body-text { font-size: 23px; line-height: 1.55; color: #6B412D; font-weight: 500; max-width: 880px; opacity: 0.92; }
+.body-text .strong { color: #A95532; font-weight: 700; }
+.bottom { display: flex; justify-content: space-between; align-items: center; border-top: 1px solid rgba(107,65,45,0.2); padding-top: 30px; }
+.note { font-size: 18px; color: #6B412D; font-weight: 500; font-style: italic; }
+.brand { font-size: 18px; color: #6B412D; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; }
+</style>
+</head>
+<body>
+  <div class="top">
+    <div class="label">{{LABEL_CONTRAINTUITIVO}}</div>
+    <div class="page">04 / 05</div>
+  </div>
+  <div class="middle">
+    <div class="eyebrow">{{EYEBROW_CONTRAINTUITIVO}}</div>
+    <div class="headline-contra">{{HEADLINE_CONTRAINTUITIVO}}</div>
+    <div class="body-text">{{TEXTO_CONTRAINTUITIVO}}</div>
+  </div>
+  <div class="bottom">
+    <div class="note">{{NOTA_RODAPE_4}}</div>
+    <div class="brand">flowAI Digital</div>
+  </div>
+</body>
+</html>

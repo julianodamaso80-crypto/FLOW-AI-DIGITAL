@@ -1,0 +1,32 @@
+{
+  "LABEL_CAPA": "DADO DA SEMANA",
+  "HEADLINE_CAPA": "88% das empresas já <span class='highlight'>lucram</span> com IA. <br>E a sua?",
+  "SUBTITULO_CAPA": "Stanford HAI · 2026",
+
+  "LABEL_SLIDE2": "O DADO",
+  "EYEBROW_SLIDE2": "Pesquisa global, 12 mil empresas",
+  "NUMERO_DESTAQUE": "88%",
+  "CONTEXTO_NUMERO": "das empresas que adotaram IA reportam aumento de receita. 30% crescem mais de 10% só com isso.",
+  "FONTE_DADO": "Stanford HAI 2026",
+
+  "LABEL_SLIDE3": "A REALIDADE",
+  "PERGUNTA_DOR": "Onde a sua empresa está <span class='em'>perdendo dinheiro</span> agora?",
+  "DOR_1": "Lead manda mensagem fora do horário e ninguém responde",
+  "DOR_2": "Vendedor esquece o follow-up e o cliente fecha com outro",
+  "DOR_3": "Você não sabe quanto custa cada cliente novo",
+
+  "LABEL_SLIDE4": "A SOLUÇÃO",
+  "HEADLINE_SOLUCAO": "Um time de IA <span class='em'>operando 24/7</span> dentro do seu negócio",
+  "CARD1_TITULO": "Atendimento",
+  "CARD1_DESC": "Responde leads em segundos, qualifica e agenda sozinho",
+  "CARD2_TITULO": "Vendas",
+  "CARD2_DESC": "Acompanha cada lead até fechar. Nenhum escapa.",
+  "CARD3_TITULO": "Tráfego",
+  "CARD3_DESC": "Sobe campanhas baseado em dados, não em achismo",
+  "CARD4_TITULO": "Dashboard",
+  "CARD4_DESC": "Todos os números do seu negócio no celular, em tempo real",
+
+  "CTA_KICKER": "ENQUANTO VOCÊ LÊ ISSO",
+  "HEADLINE_CTA": "Seu concorrente já está <span class='em'>3 passos à frente.</span>",
+  "SUBTITLE_CTA": "Em 30 minutos a gente desenha o processo da sua empresa. Você sai com plano de ação gratuito mesmo se não fechar."
+}

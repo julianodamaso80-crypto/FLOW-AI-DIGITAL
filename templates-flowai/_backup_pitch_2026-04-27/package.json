@@ -1,0 +1,10 @@
+{
+  "name": "flowai-posts",
+  "version": "1.0.0",
+  "scripts": {
+    "gerar": "node gerar-posts.js dados.json"
+  },
+  "dependencies": {
+    "puppeteer": "^21.0.0"
+  }
+}

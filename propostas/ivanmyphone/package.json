@@ -1,0 +1,11 @@
+{
+  "name": "proposta-ivanmyphone",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "render": "node render.js"
+  },
+  "dependencies": {
+    "puppeteer": "^23.10.4"
+  }
+}

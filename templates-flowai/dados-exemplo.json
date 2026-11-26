@@ -1,0 +1,35 @@
+{
+  "data_geracao": "2026-04-27",
+  "carrosseis": [
+    {
+      "SLUG": "carrossel-1-pwc-20-levam-74",
+      "MODO": "AUTORIDADE",
+      "DATA_RADAR": "Radar / 27.04.2026",
+      "LABEL_GANCHO": "DADO DA SEMANA",
+      "HEADLINE_GANCHO": "74% do ganho de IA está indo para apenas <span class='highlight'>20%</span> das empresas.",
+      "FONTE_GANCHO": "PwC 2026 AI Performance Study",
+      "LABEL_CONTEXTO": "O DADO",
+      "EYEBROW_CONTEXTO": "1.217 executivos · 25 setores",
+      "NUMERO_DESTAQUE": "7,2x",
+      "TEXTO_CONTEXTO": "é quanto a elite captura a mais que os pares. A diferença não é volume de IA — é se ela ataca crescimento ou só corte de custo.",
+      "FONTE_DETALHADA": "PwC 2026 AI Performance Study",
+      "LABEL_PROVOCACAO": "REPENSE",
+      "HEADLINE_PROVOCACAO": "Três decisões na <span class='em'>segunda de manhã</span>",
+      "PROVOCACAO_1": "Pare de medir IA por horas economizadas. Comece a medir por receita nova ou ticket médio movido.",
+      "PROVOCACAO_2": "Liste os 3 produtos que você venderia se tivesse 30% mais capacidade analítica. Essa é sua agenda real de IA.",
+      "PROVOCACAO_3": "Defina UMA frente de crescimento (não 5) para receber IA primeiro. Os 20% que ganham têm foco, não portfólio.",
+      "NOTA_RODAPE_3": "foco vence volume",
+      "LABEL_CONTRAINTUITIVO": "O QUE QUASE TODOS LEEM ERRADO",
+      "EYEBROW_CONTRAINTUITIVO": "a leitura preguiçosa",
+      "HEADLINE_CONTRAINTUITIVO": "Não é sobre <span class='em'>adotar mais IA.</span>",
+      "TEXTO_CONTRAINTUITIVO": "As empresas que mais investiram em ferramentas estão entre os 80% que NÃO capturam valor. O fator decisivo não é volume — é se a IA ataca uma frente de crescimento ou só pinta processo antigo de azul. Quem corre comprando licença repete o erro. Quem para e redesenha o modelo de receita ganha.",
+      "NOTA_RODAPE_4": "investimento sem foco vira custo",
+      "LABEL_PERGUNTA": "FICA A PERGUNTA",
+      "KICKER_PERGUNTA": "PARA O DONO DE EMPRESA",
+      "PERGUNTA_PRINCIPAL": "Sua empresa usa IA pra <span class='em'>cortar custo</span> ou pra <span class='em'>abrir receita</span>?",
+      "PERGUNTA_SECUNDARIA": "Os 20% que capturam 74% do valor decidiram isso primeiro. O resto investe sem direção e se pergunta por que o ROI não aparece.",
+      "CHAMADA_COMENTARIO": "conta nos comentários — qual é o split real?",
+      "FONTE_RODAPE": "PwC 2026 AI Performance Study"
+    }
+  ]
+}
